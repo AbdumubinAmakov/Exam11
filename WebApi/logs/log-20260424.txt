@@ -1,0 +1,319 @@
+2026-04-24 12:48:34.356 +05:00 [INF] Application is shutting down...
+2026-04-24 12:48:46.337 +05:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-24 12:48:47.330 +05:00 [WRN] The foreign key property 'Enrollment.StudentId1' was created in shadow state because a conflicting property with the simple name 'StudentId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2026-04-24 12:48:47.331 +05:00 [WRN] The foreign key property 'Review.CourseId1' was created in shadow state because a conflicting property with the simple name 'CourseId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2026-04-24 12:48:47.804 +05:00 [INF] Executed DbCommand (35ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 12:48:47.880 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 12:48:47.887 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 12:48:47.902 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."CreatedAt", a."Email", a."EmailConfirmed", a."FirstName", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetPasswordCode", a."ResetPasswordCodeExpiry", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-04-24 12:48:47.986 +05:00 [INF] Now listening on: http://localhost:5210
+2026-04-24 12:48:47.988 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-24 12:48:47.988 +05:00 [INF] Hosting environment: Development
+2026-04-24 12:48:47.989 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\Exam_11\WebApi
+2026-04-24 12:48:49.448 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/ - null null
+2026-04-24 12:48:49.488 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-04-24 12:48:49.507 +05:00 [INF] HTTP GET / responded 404 in 33.3420 ms
+2026-04-24 12:48:49.513 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/ - 404 0 null 66.4106ms
+2026-04-24 12:48:49.517 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5210/, Response status code: 404
+2026-04-24 12:48:52.201 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.html - null null
+2026-04-24 12:48:52.366 +05:00 [INF] HTTP GET /swagger/index.html responded 304 in 84.6613 ms
+2026-04-24 12:48:52.382 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.html - 304 null null 181.1492ms
+2026-04-24 12:48:52.406 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui.css - null null
+2026-04-24 12:48:52.407 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-bundle.js - null null
+2026-04-24 12:48:52.411 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.css - null null
+2026-04-24 12:48:52.420 +05:00 [INF] HTTP GET /swagger/index.css responded 304 in 4.2898 ms
+2026-04-24 12:48:52.420 +05:00 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 12.1441 ms
+2026-04-24 12:48:52.420 +05:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 9.3892 ms
+2026-04-24 12:48:52.421 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.css - 304 null null 10.2462ms
+2026-04-24 12:48:52.422 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui.css - 304 null null 16.005ms
+2026-04-24 12:48:52.423 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-bundle.js - 304 null null 16.1842ms
+2026-04-24 12:48:52.429 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-24 12:48:52.429 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.js - null null
+2026-04-24 12:48:52.442 +05:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 11.9355 ms
+2026-04-24 12:48:52.443 +05:00 [INF] HTTP GET /swagger/index.js responded 304 in 0.5205 ms
+2026-04-24 12:48:52.444 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-standalone-preset.js - 304 null null 14.5783ms
+2026-04-24 12:48:52.445 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.js - 304 null null 15.2508ms
+2026-04-24 12:48:52.526 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/v1/swagger.json - null null
+2026-04-24 12:48:52.622 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 94.8133 ms
+2026-04-24 12:48:52.624 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 98.0593ms
+2026-04-24 13:43:57.888 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/v1/swagger.json - null null
+2026-04-24 13:43:57.964 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 58.6744 ms
+2026-04-24 13:43:57.971 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 86.0282ms
+2026-04-24 13:44:03.393 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/api/Dashboard/summary - null null
+2026-04-24 13:44:03.426 +05:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-04-24 13:44:03.440 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-04-24 13:44:03.444 +05:00 [INF] HTTP GET /api/Dashboard/summary responded 401 in 35.0805 ms
+2026-04-24 13:44:03.446 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/api/Dashboard/summary - 401 0 null 52.8455ms
+2026-04-24 13:44:45.914 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/api/User/me - null null
+2026-04-24 13:44:45.928 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-24 13:44:45.933 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-04-24 13:44:45.936 +05:00 [INF] HTTP GET /api/User/me responded 401 in 13.8132 ms
+2026-04-24 13:44:45.938 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/api/User/me - 401 0 null 23.9018ms
+2026-04-24 14:15:35.355 +05:00 [INF] Application is shutting down...
+2026-04-24 14:24:38.961 +05:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-24 14:24:40.007 +05:00 [WRN] The foreign key property 'Enrollment.StudentId1' was created in shadow state because a conflicting property with the simple name 'StudentId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2026-04-24 14:24:40.011 +05:00 [WRN] The foreign key property 'Review.CourseId1' was created in shadow state because a conflicting property with the simple name 'CourseId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2026-04-24 14:24:40.589 +05:00 [INF] Executed DbCommand (40ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 14:24:40.659 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 14:24:40.670 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 14:24:40.687 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."CreatedAt", a."Email", a."EmailConfirmed", a."FirstName", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetPasswordCode", a."ResetPasswordCodeExpiry", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-04-24 14:24:40.768 +05:00 [WRN] The WebRootPath was not found: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\Exam_11\WebApi\wwwroot. Static files may be unavailable.
+2026-04-24 14:24:40.801 +05:00 [INF] Now listening on: http://localhost:5210
+2026-04-24 14:24:40.806 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-24 14:24:40.806 +05:00 [INF] Hosting environment: Development
+2026-04-24 14:24:40.808 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\Exam_11\WebApi
+2026-04-24 14:24:47.398 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/ - null null
+2026-04-24 14:24:47.444 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-04-24 14:24:47.478 +05:00 [INF] HTTP GET / responded 404 in 54.5623 ms
+2026-04-24 14:24:47.487 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/ - 404 0 null 92.0245ms
+2026-04-24 14:24:47.493 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5210/, Response status code: 404
+2026-04-24 14:24:50.807 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.html - null null
+2026-04-24 14:24:50.859 +05:00 [INF] HTTP GET /swagger/index.html responded 304 in 44.6500 ms
+2026-04-24 14:24:50.867 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.html - 304 null null 59.4416ms
+2026-04-24 14:24:50.891 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui.css - null null
+2026-04-24 14:24:50.941 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.css - null null
+2026-04-24 14:24:50.941 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-bundle.js - null null
+2026-04-24 14:24:50.961 +05:00 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 65.3640 ms
+2026-04-24 14:24:50.961 +05:00 [INF] HTTP GET /swagger/index.css responded 304 in 17.1370 ms
+2026-04-24 14:24:50.964 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui.css - 304 null null 72.6579ms
+2026-04-24 14:24:50.964 +05:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 16.0325 ms
+2026-04-24 14:24:50.966 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.css - 304 null null 25.3617ms
+2026-04-24 14:24:50.979 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.js - null null
+2026-04-24 14:24:50.979 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-bundle.js - 304 null null 38.2559ms
+2026-04-24 14:24:51.002 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-24 14:24:51.004 +05:00 [INF] HTTP GET /swagger/index.js responded 304 in 0.5607 ms
+2026-04-24 14:24:51.017 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.js - 304 null null 37.8474ms
+2026-04-24 14:24:51.020 +05:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 7.5231 ms
+2026-04-24 14:24:51.022 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-standalone-preset.js - 304 null null 20.0231ms
+2026-04-24 14:24:51.087 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/v1/swagger.json - null null
+2026-04-24 14:24:51.188 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 97.1117 ms
+2026-04-24 14:24:51.191 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 104.1627ms
+2026-04-24 14:58:36.125 +05:00 [INF] Application is shutting down...
+2026-04-24 15:16:43.796 +05:00 [WRN] The foreign key property 'Review.CourseId1' was created in shadow state because a conflicting property with the simple name 'CourseId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2026-04-24 15:16:53.615 +05:00 [WRN] The foreign key property 'Review.CourseId1' was created in shadow state because a conflicting property with the simple name 'CourseId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2026-04-24 15:16:53.920 +05:00 [INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-04-24 15:16:54.062 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-24 15:16:54.118 +05:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-04-24 15:16:54.127 +05:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-04-24 15:16:54.132 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-04-24 15:16:54.136 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-04-24 15:16:54.144 +05:00 [INF] Applying migration '20260424101645_FixStudentEnrollmentRelation'.
+2026-04-24 15:16:54.176 +05:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Enrollments" DROP CONSTRAINT "FK_Enrollments_Students_StudentId";
+2026-04-24 15:16:54.185 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DROP INDEX "IX_Courses_CategoryId_Price";
+2026-04-24 15:16:54.193 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DROP INDEX "IX_Courses_Title";
+2026-04-24 15:16:54.207 +05:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Students" DROP COLUMN "FullName";
+2026-04-24 15:16:54.209 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Courses" RENAME COLUMN "ImageUrl" TO "ThumbnailPath";
+2026-04-24 15:16:54.241 +05:00 [INF] Executed DbCommand (31ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Reviews" ADD "Comment" text NOT NULL DEFAULT '';
+2026-04-24 15:16:54.335 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Reviews" ADD "CourseId1" uuid NOT NULL DEFAULT '00000000-0000-0000-0000-000000000000';
+2026-04-24 15:16:54.361 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Courses" ALTER COLUMN "IsPublished" DROP DEFAULT;
+2026-04-24 15:16:54.449 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Courses" ALTER COLUMN "CreatedAt" DROP DEFAULT;
+2026-04-24 15:16:54.531 +05:00 [INF] Executed DbCommand (40ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Reviews_CourseId1" ON "Reviews" ("CourseId1");
+2026-04-24 15:16:54.558 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Courses_CategoryId" ON "Courses" ("CategoryId");
+2026-04-24 15:16:54.562 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Courses_InstructorId" ON "Courses" ("InstructorId");
+2026-04-24 15:16:54.574 +05:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Courses" ADD CONSTRAINT "FK_Courses_AspNetUsers_InstructorId" FOREIGN KEY ("InstructorId") REFERENCES "AspNetUsers" ("Id") ON DELETE RESTRICT;
+2026-04-24 15:16:54.584 +05:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Enrollments" ADD CONSTRAINT "FK_Enrollments_Students_StudentId" FOREIGN KEY ("StudentId") REFERENCES "Students" ("Id") ON DELETE CASCADE;
+2026-04-24 15:16:54.589 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Reviews" ADD CONSTRAINT "FK_Reviews_Courses_CourseId1" FOREIGN KEY ("CourseId1") REFERENCES "Courses" ("Id") ON DELETE CASCADE;
+2026-04-24 15:16:54.610 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Students" ADD CONSTRAINT "FK_Students_AspNetUsers_UserId" FOREIGN KEY ("UserId") REFERENCES "AspNetUsers" ("Id") ON DELETE CASCADE;
+2026-04-24 15:16:54.613 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20260424101645_FixStudentEnrollmentRelation', '10.0.7');
+2026-04-24 15:24:41.802 +05:00 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-04-24 15:24:41.966 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-24 15:24:42.018 +05:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-04-24 15:24:42.031 +05:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-04-24 15:24:42.033 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-04-24 15:24:42.036 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-04-24 15:24:42.043 +05:00 [INF] Applying migration '20260424102434_FixReviewRelation'.
+2026-04-24 15:24:42.065 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Reviews" DROP CONSTRAINT "FK_Reviews_Courses_CourseId1";
+2026-04-24 15:24:42.071 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DROP INDEX "IX_Reviews_CourseId1";
+2026-04-24 15:24:42.072 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Reviews" DROP COLUMN "CourseId1";
+2026-04-24 15:24:42.112 +05:00 [INF] Executed DbCommand (38ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "Reviews" ALTER COLUMN "Comment" TYPE character varying(1000);
+2026-04-24 15:24:42.120 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20260424102434_FixReviewRelation', '10.0.7');
+2026-04-24 15:25:35.730 +05:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-24 15:25:36.592 +05:00 [INF] Executed DbCommand (35ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 15:25:36.653 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 15:25:36.661 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 15:25:36.679 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."CreatedAt", a."Email", a."EmailConfirmed", a."FirstName", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetPasswordCode", a."ResetPasswordCodeExpiry", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-04-24 15:25:36.747 +05:00 [WRN] The WebRootPath was not found: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\Exam_11\WebApi\wwwroot. Static files may be unavailable.
+2026-04-24 15:25:36.769 +05:00 [INF] Now listening on: http://localhost:5210
+2026-04-24 15:25:36.775 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-24 15:25:36.778 +05:00 [INF] Hosting environment: Development
+2026-04-24 15:25:36.779 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\Exam_11\WebApi
+2026-04-24 15:25:41.061 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/ - null null
+2026-04-24 15:25:41.103 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-04-24 15:25:41.127 +05:00 [INF] HTTP GET / responded 404 in 39.2279 ms
+2026-04-24 15:25:41.136 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/ - 404 0 null 76.2758ms
+2026-04-24 15:25:41.144 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5210/, Response status code: 404
+2026-04-24 15:25:43.627 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.html - null null
+2026-04-24 15:25:43.674 +05:00 [INF] HTTP GET /swagger/index.html responded 304 in 40.1472 ms
+2026-04-24 15:25:43.680 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.html - 304 null null 52.6218ms
+2026-04-24 15:25:43.707 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui.css - null null
+2026-04-24 15:25:43.708 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-bundle.js - null null
+2026-04-24 15:25:43.708 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.css - null null
+2026-04-24 15:25:43.721 +05:00 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 9.0321 ms
+2026-04-24 15:25:43.721 +05:00 [INF] HTTP GET /swagger/index.css responded 304 in 3.8893 ms
+2026-04-24 15:25:43.722 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui.css - 304 null null 14.6529ms
+2026-04-24 15:25:43.723 +05:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 9.3407 ms
+2026-04-24 15:25:43.723 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.css - 304 null null 15.189ms
+2026-04-24 15:25:43.726 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-bundle.js - 304 null null 18.3397ms
+2026-04-24 15:25:43.728 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-24 15:25:43.730 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.js - null null
+2026-04-24 15:25:43.746 +05:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 13.4372 ms
+2026-04-24 15:25:43.747 +05:00 [INF] HTTP GET /swagger/index.js responded 304 in 0.6058 ms
+2026-04-24 15:25:43.749 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-standalone-preset.js - 304 null null 21.1693ms
+2026-04-24 15:25:43.751 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.js - 304 null null 20.2131ms
+2026-04-24 15:25:43.817 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/v1/swagger.json - null null
+2026-04-24 15:25:43.924 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 99.7174 ms
+2026-04-24 15:25:43.932 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 115.103ms
+2026-04-24 15:38:33.549 +05:00 [INF] Application is shutting down...
+2026-04-24 15:41:35.724 +05:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-24 15:41:36.642 +05:00 [INF] Executed DbCommand (36ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 15:41:36.703 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 15:41:36.709 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-04-24 15:41:36.723 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."CreatedAt", a."Email", a."EmailConfirmed", a."FirstName", a."LastName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetPasswordCode", a."ResetPasswordCodeExpiry", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-04-24 15:41:36.787 +05:00 [WRN] The WebRootPath was not found: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\Exam_11\WebApi\wwwroot. Static files may be unavailable.
+2026-04-24 15:41:36.813 +05:00 [INF] Now listening on: http://localhost:5210
+2026-04-24 15:41:36.820 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-24 15:41:36.821 +05:00 [INF] Hosting environment: Development
+2026-04-24 15:41:36.823 +05:00 [INF] Content root path: D:\2025-2026\Softclub\KursiCsharp\4-ум МОҲ\Exam\Exam_11\WebApi
+2026-04-24 15:41:39.256 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/ - null null
+2026-04-24 15:41:39.298 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-04-24 15:41:39.324 +05:00 [INF] HTTP GET / responded 404 in 41.3885 ms
+2026-04-24 15:41:39.338 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/ - 404 0 null 83.5347ms
+2026-04-24 15:41:39.351 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5210/, Response status code: 404
+2026-04-24 15:41:44.696 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.html - null null
+2026-04-24 15:41:44.750 +05:00 [INF] HTTP GET /swagger/index.html responded 304 in 46.3509 ms
+2026-04-24 15:41:44.756 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.html - 304 null null 59.9166ms
+2026-04-24 15:41:44.763 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui.css - null null
+2026-04-24 15:41:44.763 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.css - null null
+2026-04-24 15:41:44.764 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-bundle.js - null null
+2026-04-24 15:41:44.772 +05:00 [INF] HTTP GET /swagger/index.css responded 304 in 5.5080 ms
+2026-04-24 15:41:44.772 +05:00 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 7.0423 ms
+2026-04-24 15:41:44.773 +05:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 4.5499 ms
+2026-04-24 15:41:44.773 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.css - 304 null null 10.0359ms
+2026-04-24 15:41:44.774 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui.css - 304 null null 10.767ms
+2026-04-24 15:41:44.775 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-bundle.js - 304 null null 11.4139ms
+2026-04-24 15:41:44.779 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-24 15:41:44.781 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/index.js - null null
+2026-04-24 15:41:44.786 +05:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 3.8412 ms
+2026-04-24 15:41:44.786 +05:00 [INF] HTTP GET /swagger/index.js responded 304 in 0.3276 ms
+2026-04-24 15:41:44.787 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/swagger-ui-standalone-preset.js - 304 null null 7.6569ms
+2026-04-24 15:41:44.788 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/index.js - 304 null null 7.2608ms
+2026-04-24 15:41:44.850 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5210/swagger/v1/swagger.json - null null
+2026-04-24 15:41:44.957 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 96.3401 ms
+2026-04-24 15:41:44.964 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5210/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 113.6542ms
+2026-04-24 16:02:35.693 +05:00 [INF] Application is shutting down...
